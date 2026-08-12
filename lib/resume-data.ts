@@ -50,7 +50,7 @@ export type LanguageItem = {
 
 export const profile: Profile = {
   name: "Fauzan Ejaz",
-  title: "Data Scientist",
+  title: "AI ENGINEER",
   location: "MILAN, Italy",
   phones: ["+39 3421014345", "+91 9832887252"],
   email: "ejazfauzan14@gmail.com",
@@ -109,7 +109,7 @@ export const languages: LanguageItem[] = [
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Data Scientist",
+    role: "AI Engineer | Data Scientist",
     company: "GEKO S.p.A",
     context: "Energy & Ambient",
     location: "Naples, Italy",
