@@ -51,7 +51,7 @@ export type LanguageItem = {
 export const profile: Profile = {
   name: "Fauzan Ejaz",
   title: "Data Scientist",
-  location: "Napoli, Italy",
+  location: "MILAN, Italy",
   phones: ["+39 342 1014345", "+91 9832887252"],
   email: "ejazfauzan14@gmail.com",
   links: [{ label: "GitHub", href: "https://github.com/fauzan111" }],
@@ -113,7 +113,7 @@ export const experience: ExperienceItem[] = [
     company: "GEKO S.p.A",
     context: "Energy & Ambient",
     location: "Naples, Italy",
-    period: "Jul 2025 – Dec 2025",
+    period: "July 2025 – June 2026",
     highlights: [
       "Developed a production-ready time series forecasting pipeline using Python, Pandas, Scikit-learn, and XGBoost, predicting hourly electricity consumption across Italian zones with improved accuracy through Optuna hyperparameter tuning and temporal cross-validation.",
       "Implemented unsupervised clustering (K-Means, DTW, HAC) on zone-wise consumption and weather patterns to identify region-specific behaviours, enabling cluster-based model training that improved RMSE and R² performance by over 15% compared to baseline models.",
@@ -124,7 +124,7 @@ export const experience: ExperienceItem[] = [
     role: "Data Analyst",
     company: "LTIMindtree",
     location: "Kolkata, India",
-    period: "Jan 2022 – Oct 2023",
+    period: "Jan 2021 – Oct 2023",
     highlights: [
       "Utilized SQL for database querying and data extraction, Python for data wrangling and analysis, and Excel for data manipulation and visualization.",
       "Developed and maintained automated reporting dashboards using Tableau to track key performance indicators and metrics.",
