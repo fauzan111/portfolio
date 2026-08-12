@@ -109,7 +109,7 @@ export const languages: LanguageItem[] = [
 
 export const experience: ExperienceItem[] = [
   {
-    role: "AI Engineer | Data Scientist",
+    role: "AI/ML Engineer",
     company: "GEKO S.p.A",
     context: "Energy & Ambient",
     location: "Naples, Italy",
