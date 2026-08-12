@@ -115,9 +115,9 @@ export const experience: ExperienceItem[] = [
     location: "Naples, Italy",
     period: "July 2025 – June 2026",
     highlights: [
-      "Developed a production-ready time series forecasting pipeline using Python, Pandas, Scikit-learn, and XGBoost, predicting hourly electricity consumption across Italian zones with improved accuracy through Optuna hyperparameter tuning and temporal cross-validation.",
-      "Implemented unsupervised clustering (K-Means, DTW, HAC) on zone-wise consumption and weather patterns to identify region-specific behaviours, enabling cluster-based model training that improved RMSE and R² performance by over 15% compared to baseline models.",
-      "Engineered advanced features including lag variables, rolling statistics, Fourier seasonality terms, and weather-based indicators (temperature, humidity, altitude), and automated model training, evaluation, and saving workflows for each cluster — preparing the pipeline for production deployment and monitoring.",
+      "Developed and deployed electricity-consumption forecasting models (XGBoost, Scikit-learn) with Optuna hyperparameter optimisation for seasonal Italian energy-demand patterns, Built an automated model evaluation and monitoring pipeline integrated into CI/CD (GitHub Actions + Docker),enabling real-time performance tracking and early drift detection across live forecasting outputs.",
+      "Containerised all ML services with Docker for reproducible training, testing, and inference environments across development and production, reducing environment-related failures to zero.",
+      "Applied PyTorch-based deep learning and ONNX model optimisation to energy time-series models, reducing inference latency for CPU-constrained production environments. Engineered a production-grade ETL pipeline processing Italian smart-meter energy data with multi-layer validation achieving 99% data integrity before model ingestion. ",
     ],
   },
   {
@@ -126,8 +126,9 @@ export const experience: ExperienceItem[] = [
     location: "Kolkata, India",
     period: "Jan 2021 – Oct 2023",
     highlights: [
-      "Utilized SQL for database querying and data extraction, Python for data wrangling and analysis, and Excel for data manipulation and visualization.",
-      "Developed and maintained automated reporting dashboards using Tableau to track key performance indicators and metrics.",
+      "Authored complex SQL pipelines for data extraction and transformation, reducing manual reporting preparation time by ~30% through automation.",
+      "Built and maintained Power BI dashboards for KPI monitoring used daily by cross-functional teams, replacing manual spreadsheet workflows with live data connections.",
+      "Conducted exploratory data analysis on large structured datasets, identifying data-quality issues and correcting upstream ETL logic. ",
     ],
   },
 ];
@@ -135,12 +136,12 @@ export const experience: ExperienceItem[] = [
 export const education: EducationItem[] = [
   {
     degree: "Master's in Data Science",
-    institution: "University of Napoli Federico II, Italy",
+    institution: "University of Napoli Federico II, ITALY",
     period: "2023 – 2026",
   },
   {
     degree: "Bachelor of Computer Application",
-    institution: "Asansol Engineering College",
+    institution: "Asansol Engineering College, INDIA",
     note: "Grade 9/10",
     period: "2018 – 2021",
   },
@@ -170,6 +171,12 @@ export const projects: ProjectItem[] = [
     description:
       "End-to-end MLOps pipeline for predictive fault detection on Italian electricity-grid sensor data (TERNA/GSE public datasets), pairing an LSTM sequence model with Isolation Forest to flag early anomaly signals. Implemented the full production loop - MLflow experiment tracking, Airflow automated retraining, Evidently AI drift monitoring, and a FastAPI inference service containerised with Docker and deployed via GitHub Actions CI/CD.",
     tags: ["Python - LSTM - Isolation Forest - MLflow - Evidently AI - Apache Airflow - FastAPI - Docker - GitHub Actions "],
+  },
+  {
+    name: " GDPR-Guardian - PII Detection & Redaction Service (NLP / Governance) ",
+    description:
+      "Production-ready NLP service for automated PII detection and redaction in Italian/European text. Custom Microsoft Presidio recognisers detect Codice Fiscale and Italian-specific entities using spaCy's Italian model and custom NER. FastAPI gateway with Docker containerisation and an automated test suite in CI/CD - aligned with GDPR by Design and EU AI Act Article 10 datagovernance requirements.", 
+    tags: [" Microsoft Presidio - spaCy (Italian NLP) - FastAPI - Docker - CI/CD - EU AI Act - GDPR "]
   },
   {
     name: "Transformer Fine-tuning Pipeline - BERT / RoBERTa (NLP)",
