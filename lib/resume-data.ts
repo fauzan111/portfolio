@@ -52,7 +52,7 @@ export const profile: Profile = {
   name: "Fauzan Ejaz",
   title: "Data Scientist",
   location: "MILAN, Italy",
-  phones: ["+39 342 1014345", "+91 9832887252"],
+  phones: ["+39 3421014345", "+91 9832887252"],
   email: "ejazfauzan14@gmail.com",
   links: [{ label: "GitHub", href: "https://github.com/fauzan111" }],
   objective:
@@ -148,34 +148,34 @@ export const education: EducationItem[] = [
 
 export const projects: ProjectItem[] = [
   {
-    name: "End-to-End Visual Quality Control System (MLOps)",
+    name: "Multi-Tenant AI Customer Support Agent Platform (LLM / Agentic AI)",
     description:
-      "Designed an end-to-end visual quality control system for manufacturing, leveraging YOLOv8 and PyTorch to achieve 78.9% mAP on the MVTec AD dataset. Engineered an automated data pipeline handling versioning and segmentation-mask-to-bounding-box conversion for reproducibility. Optimized the model for edge deployment via ONNX export, reducing inference latency on CPU, with a Streamlit dashboard and MLflow for real-time visualization and experiment tracking.",
-    tags: ["YOLOv8", "PyTorch", "ONNX", "MLflow", "Streamlit"],
+      "Production multi-tenant support agent built on LangGraph with per-tenant pgvector RAG isolation, verified for zero cross-tenant leakage under concurrent load (~53 req/s across 3 tenants). A confidence-based deterministic gate escalates low-confidence answers to human agents via webhook, with per-tenant usage metering and a live dashboard. Runs fully offline (local embeddings + extractive fallback) or against Postgres/pgvector; GitHub Actions CI and deployed live on Render. ",
+    tags: ["LangGraph - RAG - pgvector - FastAPI - Docker - CI/CD - Render (live)"],
   },
   {
-    name: "GDPR-Guardian",
+    name: "Insurance Claims Triage & Risk-Scoring Agent (ML + LLM / EU AI Act)",
     description:
-      "A GDPR compliance & privacy-by-design service for the Italian/European market that automatically detects and redacts sensitive data such as the Codice Fiscale using custom Presidio recognizers and spaCy's Italian model, ensuring data safety before it reaches the database. Demonstrates full end-to-end containerization with Docker, an API gateway for data governance, and full-stack data science from custom logic to deployment.",
-    tags: ["Presidio", "spaCy", "Docker", "Data Governance"],
+      "Compliance-focused claims-triage system combining a deterministic policy verifier, a trained scikit-learn fraud classifier (fixed seed, top-factor explainability) and an LLM that drafts settlement reasoning while code computes the amount. A non-bypassable human-approval gate is the only path to settlement, backed by a fully queryable audit trail attributing every step to code / model / LLM / human. README maps the pipeline to EU AI Act high-risk controls. ",
+    tags: ["Scikit-learn - LangGraph - Explainable ML - FastAPI - Docker - EU AI Act "],
   },
   {
-    name: "Sentiment Analysis on Amazon Food Reviews (BERT/RoBERTa)",
+    name: "Document Intelligence & ERP Integration Agent (LLM / Automation)",
     description:
       "Preprocessed 360K+ Amazon food reviews using NLP techniques (tokenization, stop-word removal, TF-IDF). Fine-tuned a transformer-based BERT/RoBERTa model to classify sentiment into positive, neutral, and negative, achieving an 88% F1-score and outperforming VADER and baseline models. Handled imbalanced classes, implemented multilingual detection, and served the model with MLflow plus live monitoring via Weights & Biases in a Docker-ready deployment.",
-    tags: ["BERT", "RoBERTa", "NLP", "MLflow", "Weights & Biases"],
+    tags: ["LLM Extraction - Pydantic - OCR (Tesseract) - SAP OData -FastAPI - Docker - CI/CD  "],
   },
   {
-    name: "Drug Store Price Prediction",
+    name: "Grid Anomaly Detection & Predictive Maintenance Pipeline (Energy / MLOps)",
     description:
-      "Analyzed sales data for Rossmann, a major German drugstore chain with a strong European presence, using an open-source Rossmann dataset to surface insights that enhance the company's decision-making and operational strategies.",
-    tags: ["Forecasting", "EDA", "Machine Learning"],
+      "End-to-end MLOps pipeline for predictive fault detection on Italian electricity-grid sensor data (TERNA/GSE public datasets), pairing an LSTM sequence model with Isolation Forest to flag early anomaly signals. Implemented the full production loop - MLflow experiment tracking, Airflow automated retraining, Evidently AI drift monitoring, and a FastAPI inference service containerised with Docker and deployed via GitHub Actions CI/CD.",
+    tags: ["Python - LSTM - Isolation Forest - MLflow - Evidently AI - Apache Airflow - FastAPI - Docker - GitHub Actions "],
   },
   {
-    name: "Gesture Detection — Volume Control",
+    name: "Transformer Fine-tuning Pipeline - BERT / RoBERTa (NLP)",
     description:
-      "Enables gesture-based control of computer volume using hand tracking. A hand-tracking module detects key landmarks to recognize gestures; moving the hand closer or farther adjusts the volume for a seamless, hands-free experience, built with a modular approach that simplifies development.",
-    tags: ["Computer Vision", "Hand Tracking", "Python"],
+      "End-to-end pipeline fine-tuning BERT and RoBERTa on 360K+ text samples, achieving 88% F1-score on 3-class sentiment classification and outperforming VADER and TF-IDF baselines. Handled class imbalance, subword tokenisation, and multilingual input; full experiment tracking and model registry via MLflow and Weights & Biases. Deployed a Docker-ready inference endpoint; reproducible via fixed seeds, versioned datasets, pinned dependencies. ",
+    tags: ["Hugging Face Transformers - BERT / RoBERTa - PyTorch - MLflow - Weights & Biases - Docker "],
   },
   {
     name: "AI-Powered Commerce Agent",
