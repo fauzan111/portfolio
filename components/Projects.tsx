@@ -42,6 +42,17 @@ export default function Projects() {
                 </div>
               )}
 
+              {project.href && (
+                <a
+                  href={project.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex self-start rounded border border-ember/40 px-4 py-2 text-sm font-medium text-flame transition-colors hover:bg-ember/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-flame"
+                >
+                  View source and evaluation
+                </a>
+              )}
+
               {/* ember sweep along the bottom on hover */}
               <span className="absolute bottom-0 left-0 h-0.5 w-0 bg-ember-gradient transition-all duration-700 group-hover:w-full" />
             </article>

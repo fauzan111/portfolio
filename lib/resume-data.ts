@@ -36,6 +36,7 @@ export type ProjectItem = {
   name: string;
   description: string;
   tags?: string[];
+  href?: string;
 };
 
 export type SkillGroup = {
@@ -148,6 +149,13 @@ export const education: EducationItem[] = [
 ];
 
 export const projects: ProjectItem[] = [
+  {
+    name: "EdgeRoute — Network-aware inference placement",
+    description:
+      "Built a measured inference-placement lab with three CPU-limited worker containers, refreshed telemetry and a guarded q90 latency predictor. Compared learned routing with always-near, lowest-RTT and least-queue baselines in 80 frozen prospective runs covering 2,560 foreground requests. Enforced original deadlines and bounded retries, independently accounted for duplicate work, and delivered recorded request replay. Results are mixed: learned routing did not consistently outperform the strongest baseline; the single-host emulation and telemetry-refresh limitation are documented.",
+    tags: ["Python", "scikit-learn", "NumPy", "Docker", "Quantile regression", "Systems evaluation"],
+    href: "https://github.com/fauzan111/network-aware-edge-inference-placement",
+  },
   {
     name: "Multi-Tenant AI Customer Support Agent Platform (LLM / Agentic AI)",
     description:
